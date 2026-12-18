@@ -1,3 +1,13 @@
+# Project Rules
+
+- Next.js (App Router), TypeScript strict, Tailwind CSS, Vitest.
+- Cost calculation and recommendations are deterministic pure functions. No LLM there.
+- Never invent prices, benchmarks, user interviews or build log entries. If you can't verify something, say so.
+- No secrets in the repo or client code.
+- Use Conventional Commits, one small logical change per commit.
+- Before each commit, run lint, type-check and tests.
+- Explain your plan before writing code, and explain what you changed afterwards.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know
